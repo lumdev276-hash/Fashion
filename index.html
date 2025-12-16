@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fashion Store</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <h2 class="logo">Fashionly</h2>
+  <ul class="nav-links">
+    <li><a href="#categories">Categories</a></li>
+    <li><a href="#products">Shop</a></li>
+    <li><a href="#" id="cart-btn">Cart (<span id="cart-count">0</span>)</a></li>
+  </ul>
+</nav>
+
+<!-- HERO SLIDER -->
+<section class="hero">
+  <div class="slider">
+    <div class="slide active"><img src="image 1.jpg"></div>
+    <div class="slide"><img src="image 2.jpg"></div>
+    <div class="slide"><img src="image 3.jpg"></div>
+     <div class="slide"><img src="image 4.jpg"></div>
+      <div class="slide"><img src="image 5.jpg"></div>
+
+  </div><div class="slide"><img src="image 6.jpg"></div>
+  <div class="controls">
+    <span class="prev">❮</span>
+    <span class="next">❯</span>
+  </div>
+</section>
+
+<!-- CATEGORIES -->
+<section id="categories" class="categories">
+  <h2>Shop by Category</h2>
+  <div class="cat-container">
+    <div class="cat-card" data-filter="women">Women</div>
+    <div class="cat-card" data-filter="men">Men</div>
+    <div class="cat-card" data-filter="kids">Kids</div>
+    <div class="cat-card" data-filter="all">All</div>
+  </div>
+</section>
+
+<!-- PRODUCTS -->
+<section id="products" class="products">
+  <h2>Featured Products</h2>
+  <div class="product-container">
+
+    <div class="product-card" data-category="women">
+      <img src="clas.jpg">
+      <h3>Elegant Dress</h3>
+      <p>$49.99</p>
+      <button class="add-cart">Add to Cart</button>
+    </div>
+
+    <div class="product-card" data-category="men">
+      <img src="jaket.jpg">
+      <h3>Casual Jacket</h3>
+      <p>$59.99</p>
+      <button class="add-cart">Add to Cart</button>
+    </div>
+
+    <div class="product-card" data-category="kids">
+      <img src="hoddi.jpg">
+      <h3>Kids Hoodie</h3>
+      <p>$29.99</p>
+      <button class="add-cart">Add to Cart</button>
+    </div>
+
+    <div class="product-card" data-category="women">
+      <img src="formal.jpg">
+      <h3>Formal Outfit
+</h3>
+      <p>$19.99</p>
+      <button class="add-cart">Add to Cart</button>
+    </div>
+
+  </div>
+</section>
+
+<!-- NEWSLETTER -->
+<section class="newsletter">
+  <h2>Join Our Newsletter</h2>
+  <input type="email" placeholder="Enter your email">
+  <button class="sub-btn">Subscribe</button>
+</section>
+<footer class="footer">
+  <div class="footer-container">
+    <div class="footer-about">
+      <h3>About Us</h3>
+      <p>We are committed to providing the best products and services to our customers. Explore our site to find out more!</p>
+    </div>
+    
+    <div class="footer-links">
+      <h3>Quick Links</h3>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Products</a></li>
+        <li><a href="#">Services</a></li>
+        <li><a href="#">Blog</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-contact">
+      <h3>Contact Us</h3>
+      <p>Email: support@example.com</p>
+      <p>Phone: +123 456 7890</p>
+      <p>Address: 123 Main Street, City, Country</p>
+    </div>
+
+    <div class="footer-newsletter">
+      <h3>Newsletter</h3>
+      <p>Subscribe to our newsletter to get the latest updates.</p>
+      <form>
+        <input type="email" placeholder="Your email">
+        <button type="submit">Subscribe</button>
+      </form>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>&copy; 2025 YourCompany. All Rights Reserved.</p>
+    <div class="social-icons">
+      <a href="#">FB</a>
+      <a href="#">TW</a>
+      <a href="#">IG</a>
+      <a href="#">LN</a>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
